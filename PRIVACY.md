@@ -1,6 +1,6 @@
 # Política de Privacidade / Privacy Policy / Politique de Confidentialité / Política de Privacidad
 
-**FM26 Scout & Editor (macOS)** — Última atualização / Last updated: 2026-12-16
+**FM Scout & Editor (macOS)** — Última atualização / Last updated: 2026-12-16
 
 [Português](#português) • [English](#english) • [Français](#français) • [Español](#español)
 
@@ -9,7 +9,7 @@
 ## Português
 
 ### 1. Resumo
-O **FM26 Scout & Editor** foi concebido com privacidade total desde a origem:
+O **FM Scout & Editor** foi concebido com privacidade total desde a origem:
 - **Zero recolha de dados pessoais.**
 - **Zero telemetria, analytics, rastreamento ou relatórios remotos de erros.**
 - **100% offline** — a aplicação não comunica com nenhum servidor externo em segundo plano.
@@ -34,14 +34,14 @@ A aplicação é 100% gratuita e inclui botões opcionais de apoio voluntário (
 - A aplicação **nunca vê, recolhe, processa nem armazena** dados bancários, cartões ou informações de pagamento — qualquer donativo é processado exclusivamente pela Revolut ao abrigo da política de privacidade da Revolut.
 
 ### 5. Contacto e Alterações
-Por se tratar de uma ferramenta independente sem contas nem servidores, não existem dados de utilizadores armazenados externamente para consultar ou eliminar. Quaisquer dúvidas podem ser colocadas através do repositório público no GitHub (`jmcsimoes111-ctrl/fm26-scout-editor`).
+Por se tratar de uma ferramenta independente sem contas nem servidores, não existem dados de utilizadores armazenados externamente para consultar ou eliminar. Quaisquer dúvidas podem ser colocadas através do repositório público no GitHub (`jmcsimoes111-ctrl/fm-scout-editor`).
 
 ---
 
 ## English
 
 ### 1. Summary
-**FM26 Scout & Editor** is built with privacy by design:
+**FM Scout & Editor** is built with privacy by design:
 - **Zero personal data collection.**
 - **Zero telemetry, analytics, tracking, or remote crash reporting.**
 - **100% offline** — the app makes no background network connections to any external server.
@@ -66,14 +66,14 @@ The app is 100% free and includes optional voluntary support links (*"Support vi
 - The app **never sees, collects, processes, or stores** any payment, banking, or personal information — any voluntary donation is handled solely by Revolut under Revolut's own privacy policy.
 
 ### 5. Contact & Updates
-Because this independent utility uses no accounts or remote servers, no user data is stored externally. Questions can be raised via the public GitHub page (`jmcsimoes111-ctrl/fm26-scout-editor`).
+Because this independent utility uses no accounts or remote servers, no user data is stored externally. Questions can be raised via the public GitHub page (`jmcsimoes111-ctrl/fm-scout-editor`).
 
 ---
 
 ## Français
 
 ### 1. Résumé
-**FM26 Scout & Editor** est conçu dans le respect total de votre vie privée :
+**FM Scout & Editor** est conçu dans le respect total de votre vie privée :
 - **Aucune collecte de données personnelles.**
 - **Aucune télémétrie, analytique, suivi publicitaire ou rapport d'erreur à distance.**
 - **100 % hors ligne** — l'application n'établit aucune connexion réseau en arrière-plan vers un serveur externe.
@@ -98,14 +98,14 @@ L'application est 100 % gratuite et propose un bouton facultatif de soutien (*«
 - L'application **ne voit, ne collecte, ne traite ni ne stocke jamais** de données bancaires ou de paiement — tout don est traité exclusivement par Revolut conformément à sa propre politique de confidentialité.
 
 ### 5. Contact et Mises à Jour
-Cet outil indépendant ne reposant sur aucun compte ni serveur distant, aucune donnée utilisateur n'est conservée à l'extérieur. Toute question peut être posée sur la page GitHub publique (`jmcsimoes111-ctrl/fm26-scout-editor`).
+Cet outil indépendant ne reposant sur aucun compte ni serveur distant, aucune donnée utilisateur n'est conservée à l'extérieur. Toute question peut être posée sur la page GitHub publique (`jmcsimoes111-ctrl/fm-scout-editor`).
 
 ---
 
 ## Español
 
 ### 1. Resumen
-**FM26 Scout & Editor** está diseñado con privacidad total desde el principio:
+**FM Scout & Editor** está diseñado con privacidad total desde el principio:
 - **Cero recopilación de datos personales.**
 - **Cero telemetría, analíticas, rastreo ni envío remoto de errores.**
 - **100 % sin conexión (offline)** — la aplicación no se conecta a ningún servidor externo en segundo plano.
@@ -130,4 +130,4 @@ La aplicación es 100 % gratuita e incluye un botón opcional de apoyo voluntari
 - La aplicación **nunca ve, recopila, procesa ni almacena** datos bancarios ni información de pago; cualquier donación se gestiona exclusivamente a través de Revolut bajo su propia política de privacidad.
 
 ### 5. Contacto y Actualizaciones
-Al tratarse de una utilidad independiente sin cuentas ni servidores remotos, no existe ningún dato de usuario almacenado externamente. Puedes plantear cualquier duda en la página pública de GitHub (`jmcsimoes111-ctrl/fm26-scout-editor`).
+Al tratarse de una utilidad independiente sin cuentas ni servidores remotos, no existe ningún dato de usuario almacenado externamente. Puedes plantear cualquier duda en la página pública de GitHub (`jmcsimoes111-ctrl/fm-scout-editor`).
