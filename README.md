@@ -8,12 +8,12 @@ Free native **macOS 14+ (Apple Silicon — M1/M2/M3/M4)** scouting, squad & staf
 
 ## Download / Transferir
 
-- **Latest Release (macOS Apple Silicon):** [**Download FM26 Scout & Editor v1.2.0 (.dmg — 4.4 MB)**](https://github.com/jmcsimoes111-ctrl/fm26-scout-editor/releases/latest)
+- **Latest Release (macOS Apple Silicon):** [**Download FM26 Scout & Editor v1.3.0 (.dmg — 4.4 MB)**](https://github.com/jmcsimoes111-ctrl/fm26-scout-editor/releases/latest)
 - **Privacy Policy (PT / EN / FR / ES):** [PRIVACY.md](./PRIVACY.md)
 
 ### Integrity Verification (`SHA-256`)
 ```text
-a5cdc30a6f3ae1f11d9c0b8bba1727eaca313f861d34ed03d83efcd5f0f9348b  FM26-Scout-Editor-1.2.0-arm64.dmg
+2e449b0f4de12802757377ce504d3c09aeda5a3d6c36ebb24e25bffbfdfe59df  FM26-Scout-Editor-1.3.0-arm64.dmg
 ```
 
 ---
@@ -37,7 +37,7 @@ a5cdc30a6f3ae1f11d9c0b8bba1727eaca313f861d34ed03d83efcd5f0f9348b  FM26-Scout-Edi
 
 ## How to Install & Use on macOS / Como Instalar no macOS
 
-1. Open **`FM26-Scout-Editor-1.2.0-arm64.dmg`** and drag **FM26 Scout & Editor.app** into **Applications**.
+1. Open **`FM26-Scout-Editor-1.3.0-arm64.dmg`** and drag **FM26 Scout & Editor.app** into **Applications**.
 2. **First launch (Gatekeeper):** because this free community release is not signed with a paid Apple *Developer ID* certificate, macOS may show a Gatekeeper prompt on first launch:
    - Open **System Settings → Privacy & Security** and click **Open Anyway** (*Definições do Sistema → Privacidade e Segurança → Abrir Mesmo Assim*), **or**
    - Run in Terminal:
@@ -49,7 +49,7 @@ a5cdc30a6f3ae1f11d9c0b8bba1727eaca313f861d34ed03d83efcd5f0f9348b  FM26-Scout-Edi
    - Launch FM26 using the **Launch FM / Abrir FM** button inside the app.
    - Load your save in-game and press **`⌘L`** (**Load Save / Carregar Save**).
 
-> **Transparency / Transparência:** CA/PA, condition, fatigue (`jadedness`), match sharpness, morale, all 60 player attributes, all 24 staff attributes + CA/PA, and club finances write directly to live FM26 (`26.3.2`) RAM. Fields not yet calibrated in RAM (injuries, future transfers, contracts, and facilities) are clearly badged as *"Workspace Only / Só Workspace"*.
+> **Transparency / Transparência:** Live FM26 (`26.3.2`) RAM support covers CA/PA, condition, fatigue (`jadedness`), match sharpness, morale, all 60 player attributes, **all 14 positional ratings (1–20)**, **player contracts (weekly wage & expiry year)**, **live active injuries (read + instant heal & remaining days edit)**, **live arranged future transfers (read + fee/date edit & cancel)**, all 24 staff attributes + CA/PA, club finances, **all 5 club facilities (Training, Corporate, Youth, Coaching, Recruitment), club reputation, and stadium capacity**. Only creating brand-new synthetic injuries or scheduling brand-new future transfers from scratch remains workspace-only.
 
 ---
 
