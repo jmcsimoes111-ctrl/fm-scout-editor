@@ -1,6 +1,6 @@
 # FM Scout & Editor (macOS)
 
-Free native **macOS 14+ (Apple Silicon — M1/M2/M3/M4)** scouting, squad & staff analysis, and safe real-time editor for **Football Manager** — currently calibrated for **FM26 (`26.3.2`)**, with versioned multi-game architecture ready for **FM27, FM28 & future versions**.
+Free native **macOS 14+ (Apple Silicon — M1/M2/M3/M4)** scouting, squad & staff analysis, and safe real-time editor for **Football Manager** — fully calibrated for **FM26 (`26.3.2`)** and **FM27 (`27.2.1`)**, with versioned multi-game architecture ready for **FM28 & future versions**.
 
 ✅ **100% Free** • ✅ **Works with macOS SIP Enabled** (no `sudo`, no disabling protections) • ✅ **100% Offline & Zero Telemetry** ([Privacy Policy / Política de Privacidade](./PRIVACY.md)) • 🌍 **Português • English • Français • Español**
 
@@ -8,12 +8,12 @@ Free native **macOS 14+ (Apple Silicon — M1/M2/M3/M4)** scouting, squad & staf
 
 ## Download / Transferir
 
-- **Latest Release (macOS Apple Silicon):** [**Download FM Scout & Editor v1.4.0 (.dmg — 4.4 MB)**](https://github.com/jmcsimoes111-ctrl/fm-scout-editor/releases/latest)
+- **Latest Release (macOS Apple Silicon):** [**Download FM Scout & Editor v1.5.0 (.dmg — 4.4 MB)**](https://github.com/jmcsimoes111-ctrl/fm-scout-editor/releases/latest)
 - **Privacy Policy (PT / EN / FR / ES):** [PRIVACY.md](./PRIVACY.md)
 
 ### Integrity Verification (`SHA-256`)
 ```text
-cc41e76d726301e482dd3ee0a6a3afcb3a231f8ae56aed0a58190e207ecd6f4d  FM-Scout-Editor-1.4.0-arm64.dmg
+f5d3a559697de63bf6a0b9725955306d8350bbca77db0a6e965c852823dda90d  FM-Scout-Editor-1.5.0-arm64.dmg
 ```
 
 ---
@@ -23,7 +23,8 @@ cc41e76d726301e482dd3ee0a6a3afcb3a231f8ae56aed0a58190e207ecd6f4d  FM-Scout-Edito
 | Game / Jogo | Status |
 | :--- | :--- |
 | **Football Manager 26 (`26.3.2.2329565`)** | ✅ Fully calibrated — full live RAM read & write |
-| **Football Manager 27 / 28+** | 🔜 Multi-version offset profile engine ready (auto-detects install; write-guarded until calibrated per patch) |
+| **Football Manager 27 (`27.2.1.2536568`)** | ✅ Fully calibrated — full live RAM read & write (Steam & Demo verified) |
+| **Football Manager 28+** | 🔜 Multi-version offset profile engine ready (auto-detects install; write-guarded until calibrated per patch) |
 
 ---
 
@@ -46,7 +47,7 @@ cc41e76d726301e482dd3ee0a6a3afcb3a231f8ae56aed0a58190e207ecd6f4d  FM-Scout-Edito
 
 ## How to Install & Use on macOS / Como Instalar no macOS
 
-1. Open **`FM-Scout-Editor-1.4.0-arm64.dmg`** and drag **FM Scout & Editor.app** into **Applications**.
+1. Open **`FM-Scout-Editor-1.5.0-arm64.dmg`** and drag **FM Scout & Editor.app** into **Applications**.
 2. **First launch (Gatekeeper):** because this free community release is not signed with a paid Apple *Developer ID* certificate, macOS may show a Gatekeeper prompt on first launch:
    - Open **System Settings → Privacy & Security** and click **Open Anyway** (*Definições do Sistema → Privacidade e Segurança → Abrir Mesmo Assim*), **or**
    - Run in Terminal:
