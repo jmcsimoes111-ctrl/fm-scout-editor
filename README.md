@@ -8,12 +8,12 @@ Free native **macOS 14+ (Apple Silicon — M1/M2/M3/M4)** scouting, squad & staf
 
 ## Download / Transferir
 
-- **Latest Release (macOS Apple Silicon):** [**Download FM Scout & Editor v1.5.0 (.dmg — 4.4 MB)**](https://github.com/jmcsimoes111-ctrl/fm-scout-editor/releases/latest)
+- **Latest Release (macOS Apple Silicon):** [**Download FM Scout & Editor v1.6.0 (.dmg — 4.6 MB)**](https://github.com/jmcsimoes111-ctrl/fm-scout-editor/releases/latest)
 - **Privacy Policy (PT / EN / FR / ES):** [PRIVACY.md](./PRIVACY.md)
 
 ### Integrity Verification (`SHA-256`)
 ```text
-f5d3a559697de63bf6a0b9725955306d8350bbca77db0a6e965c852823dda90d  FM-Scout-Editor-1.5.0-arm64.dmg
+baf64d803fec8a7f6180daa6fd18f15d775b10f795a0e99170cc0f55a4cf68b5  FM-Scout-Editor-1.6.0-arm64.dmg
 ```
 
 ---
@@ -22,8 +22,8 @@ f5d3a559697de63bf6a0b9725955306d8350bbca77db0a6e965c852823dda90d  FM-Scout-Edito
 
 | Game / Jogo | Status |
 | :--- | :--- |
-| **Football Manager 26 (`26.3.2.2329565`)** | ✅ Fully calibrated — full live RAM read & write |
-| **Football Manager 27 (`27.2.1.2536568`)** | ✅ Fully calibrated — full live RAM read & write (Steam & Demo verified) |
+| **Football Manager 26 (`26.3.2` & patches)** | ✅ Fully calibrated + automatic RTTI auto-calibration for minor patches |
+| **Football Manager 27 (`27.2.1` & patches)** | ✅ Fully calibrated + automatic RTTI auto-calibration (Steam & Demo verified; Epic via Heroic) |
 | **Football Manager 28+** | 🔜 Multi-version offset profile engine ready (auto-detects install; write-guarded until calibrated per patch) |
 
 ---
@@ -41,13 +41,14 @@ f5d3a559697de63bf6a0b9725955306d8350bbca77db0a6e965c852823dda90d  FM-Scout-Edito
 - **Scouting Hub & Player Editor:** instant accent-insensitive multi-word search across 42,000+ live players, quick presets (*Wonderkids*, *U19 Gems*, *Bargains*, *Contract Expiring*, *Free Agents*, *Elite Mentality*), hidden attributes, fatigue/rest (`jadedness`), live active injuries (read + instant heal & duration edit), live arranged future transfers (read + fee/date edit & cancel), contracts, 14-position editor (`1–20`), radar chart, side-by-side comparison (up to 3 players), and CSV shortlist export.
 - **Clubs, Squad & Backroom Staff Analysis:** benchmark your squad and coaching staff strengths and weaknesses against league rivals, inspect positional depth, 18-role staff coverage, and edit club finances, all 5 facilities, reputation, and stadium capacity live.
 - **Staff Search & Role Specialist Finder:** search 23,000+ live staff ranked by star rating (`★`) across 23 staff roles and edit all 24 staff attributes + CA/PA directly.
+- **Automatic Startup Launcher & Patch-Agnostic RTTI:** automatically detects installed FM versions across `/Applications`, Steam libraries (including external drives), and Epic Games (`~/Games`), shows a startup version-picker popup when launching, and auto-calibrates FM26/FM27 minor patches via C++ RTTI with fail-closed struct verification.
 - **Safe Queue, Undo/Redo & `.fm` Backups:** review `old → new` diffs before applying (`⌘S`), undo/redo (`⌘Z` / `⇧⌘Z`) with automatic rollback, and create/restore `.fm` save backups directly from the built-in macOS guide (`⌘?`).
 
 ---
 
 ## How to Install & Use on macOS / Como Instalar no macOS
 
-1. Open **`FM-Scout-Editor-1.5.0-arm64.dmg`** and drag **FM Scout & Editor.app** into **Applications**.
+1. Open **`FM-Scout-Editor-1.6.0-arm64.dmg`** and drag **FM Scout & Editor.app** into **Applications**.
 2. **First launch (Gatekeeper):** because this free community release is not signed with a paid Apple *Developer ID* certificate, macOS may show a Gatekeeper prompt on first launch:
    - Open **System Settings → Privacy & Security** and click **Open Anyway** (*Definições do Sistema → Privacidade e Segurança → Abrir Mesmo Assim*), **or**
    - Run in Terminal:
@@ -56,7 +57,7 @@ f5d3a559697de63bf6a0b9725955306d8350bbca77db0a6e965c852823dda90d  FM-Scout-Edito
      ```
 3. **Connect live to Football Manager (with SIP enabled):**
    - Quit Football Manager if it is already running.
-   - Launch Football Manager using the **Launch FM / Abrir FM** button inside the app.
+   - Launch Football Manager directly from the startup popup or **Launch FM / Abrir FM** (Steam & standalone macOS work with 1 click; Steam users can also copy the optional Steam Launch Options from **macOS Help**; Epic Games macOS users can connect with SIP enabled via **Heroic Games Launcher** using the 1-click path in **macOS Help**).
    - Load your save in-game and press **`⌘L`** (**Load Save / Carregar Save**).
 
 ---
