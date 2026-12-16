@@ -1,55 +1,68 @@
 # FM26 Scout & Editor (macOS)
 
-Aplicação nativa gratuita para **macOS 14+ (Apple Silicon — M1/M2/M3/M4)** dedicada a **scouting avançado**, **análise de plantel e equipa técnica** e **edição segura em tempo real** no **Football Manager 26** (`26.3.2.2329565`).
+Free native **macOS 14+ (Apple Silicon — M1/M2/M3/M4)** scouting, squad & staff analysis, and safe real-time editor for **Football Manager 26** (`26.3.2.2329565`).
 
-✅ **100% Gratuita** • ✅ **Funciona com SIP ativado** (sem `sudo` nem desativar proteções do macOS) • ✅ **Leitura ao vivo rápida**
+✅ **100% Free** • ✅ **Works with macOS SIP Enabled** (no `sudo`, no disabling protections) • ✅ **100% Offline & Zero Telemetry** ([Privacy Policy / Política de Privacidade](./PRIVACY.md)) • 🌍 **Português • English • Français • Español**
 
 ---
 
-## Transferir (Download)
+## Download / Transferir
 
-- **Última versão (macOS Apple Silicon):** [**Transferir FM26 Scout & Editor v1.1.0 (.dmg — 4,3 MB)**](https://github.com/jmcsimoes111-ctrl/fm26-scout-editor/releases/latest)
+- **Latest Release (macOS Apple Silicon):** [**Download FM26 Scout & Editor v1.2.0 (.dmg — 4.4 MB)**](https://github.com/jmcsimoes111-ctrl/fm26-scout-editor/releases/latest)
+- **Privacy Policy (PT / EN / FR / ES):** [PRIVACY.md](./PRIVACY.md)
 
-### Verificação de Integridade (`SHA-256`)
+### Integrity Verification (`SHA-256`)
 ```text
-30323a50f207da066872ce67333e25815192e601e36960710579f2a46c8b4c16  FM26-Scout-Editor-1.1.0-arm64.dmg
+a5cdc30a6f3ae1f11d9c0b8bba1727eaca313f861d34ed03d83efcd5f0f9348b  FM26-Scout-Editor-1.2.0-arm64.dmg
 ```
 
 ---
 
-## Funcionalidades Principais
+## Languages / Idiomas (`v1.2.0`)
 
-- **Scouting Hub & Editor de Jogadores:** pesquisa instantânea (insensível a acentos e multi-palavra) em mais de 43.000 jogadores ao vivo, presets (*Wonderkids*, *Jóias Sub-19*, *Bargains*, *Fim de Contrato*, *Agentes Livres*, *Mentalidade Elite*), atributos ocultos, fadiga/descanso (`jadedness`), gráfico radar, comparação lado a lado (até 3 jogadores) e exportação de shortlists em CSV.
-- **Clubes, Análise de Plantel & Equipa Técnica:** compara pontos fortes e fracos do teu plantel e da equipa técnica face aos rivais da liga, profundidade por posição, cobertura das 18 funções de staff e edição ao vivo das finanças.
-- **Staff & Melhores Opções por Função:** pesquisa em mais de 23.000 elementos de staff ordenados por estrelas (`★`) para 23 funções do FM26 e edição direta dos 24 atributos.
-- **Fila Segura, Desfazer & Backups `.fm`:** revê alterações antes de aplicar (`⌘S`), desfaz/refaz (`⌘Z` / `⇧⌘Z`) com rollback automático, e faz cópias de segurança/reposição dos teus saves `.fm` diretamente na app (`⌘?`).
+- **Full 4-language UI & authentic Football Manager terminology:** **Português**, **English**, **Français**, and **Español** (all 60 player attributes, 24 staff attributes, 14 positions, 18 tactical roles, 23 staff roles, squad/staff analysis, and guides).
+- **Automatic macOS detection:** automatically launches in your Mac's system language — and defaults to **English** for any other system language.
+- **Instant in-app switching:** switch languages anytime from the toolbar globe menu (`🌐`) or the macOS menu bar (**Language / Idioma**).
 
 ---
 
-## Como Instalar e Usar no macOS
+## Key Features / Funcionalidades Principais
 
-1. Abre o ficheiro **`FM26-Scout-Editor-1.1.0-arm64.dmg`** e arrasta **FM26 Scout & Editor.app** para **Aplicações**.
-2. **Primeira abertura:** como esta versão gratuita não usa certificado pago *Developer ID* da Apple, o macOS pode mostrar um aviso do Gatekeeper na 1.ª abertura:
-   - Abre **Definições do Sistema → Privacidade e Segurança** e clica em **Abrir Mesmo Assim**, **ou**
-   - Executa no Terminal:
+- **Scouting Hub & Player Editor:** instant accent-insensitive multi-word search across 42,000+ live players, quick presets (*Wonderkids*, *U19 Gems*, *Bargains*, *Contract Expiring*, *Free Agents*, *Elite Mentality*), hidden attributes, fatigue/rest (`jadedness`), radar chart, side-by-side comparison (up to 3 players), and CSV shortlist export.
+- **Clubs, Squad & Backroom Staff Analysis:** benchmark your squad and coaching staff strengths and weaknesses against league rivals, inspect positional depth, 18-role staff coverage, and edit club finances live.
+- **Staff Search & Role Specialist Finder:** search 23,000+ live staff ranked by star rating (`★`) across 23 FM26 staff roles and edit all 24 staff attributes directly.
+- **Safe Queue, Undo/Redo & `.fm` Backups:** review `old → new` diffs before applying (`⌘S`), undo/redo (`⌘Z` / `⇧⌘Z`) with automatic rollback, and create/restore `.fm` save backups directly from the built-in macOS guide (`⌘?`).
+
+---
+
+## How to Install & Use on macOS / Como Instalar no macOS
+
+1. Open **`FM26-Scout-Editor-1.2.0-arm64.dmg`** and drag **FM26 Scout & Editor.app** into **Applications**.
+2. **First launch (Gatekeeper):** because this free community release is not signed with a paid Apple *Developer ID* certificate, macOS may show a Gatekeeper prompt on first launch:
+   - Open **System Settings → Privacy & Security** and click **Open Anyway** (*Definições do Sistema → Privacidade e Segurança → Abrir Mesmo Assim*), **or**
+   - Run in Terminal:
      ```bash
      xattr -dr com.apple.quarantine "/Applications/FM26 Scout & Editor.app"
      ```
-3. **Ligar ao FM26 ao vivo (com SIP ligado):**
-   - Fecha o FM26 caso já esteja aberto.
-   - Abre o FM26 clicando em **Abrir FM** dentro da aplicação.
-   - Carrega o teu save dentro do jogo e pressiona **`⌘L` (Carregar Save)**.
+3. **Connect live to FM26 (with SIP enabled):**
+   - Quit FM26 if it is already running.
+   - Launch FM26 using the **Launch FM / Abrir FM** button inside the app.
+   - Load your save in-game and press **`⌘L`** (**Load Save / Carregar Save**).
 
-> **Transparência:** CA/PA, condição, fadiga (`jadedness`), ritmo, moral, todos os 60 atributos de jogadores, todos os 24 atributos + CA/PA de staff e finanças do clube gravam diretamente na RAM do FM26 (`26.3.2`). Campos ainda não calibrados em RAM (lesões, transferências futuras, contrato e instalações) estão sinalizados como *"Só Workspace"*.
+> **Transparency / Transparência:** CA/PA, condition, fatigue (`jadedness`), match sharpness, morale, all 60 player attributes, all 24 staff attributes + CA/PA, and club finances write directly to live FM26 (`26.3.2`) RAM. Fields not yet calibrated in RAM (injuries, future transfers, contracts, and facilities) are clearly badged as *"Workspace Only / Só Workspace"*.
 
 ---
 
-## Apoiar o Projeto (Revolut)
+## Support the Project / Apoiar o Projeto (Revolut)
 
-Esta aplicação é **100% gratuita** e sem funcionalidades bloqueadas. Se te poupou tempo no FM26 e quiseres apoiar a manutenção e futuras versões (novos patches e FM27), podes fazer um donativo voluntário via Revolut:
+This app is **100% free** with no locked features. If it saved you time in FM26 and you would like to support maintenance and future updates (new patches & FM27), voluntary donations are welcome via Revolut:
 
 - **Revolut:** [https://revolut.me/jooduc31](https://revolut.me/jooduc31) (`@jooduc31`)
 
 ---
 
-*Aviso Legal: Ferramenta independente sem afiliação, patrocínio ou endosso da Sports Interactive ou da SEGA. Football Manager é marca registada dos respetivos titulares.*
+## Privacy & Legal
+
+- **Privacy Policy:** 100% offline, zero telemetry — read [PRIVACY.md](./PRIVACY.md) (Português / English / Français / Español).
+- **License:** MIT — see [LICENSE](./LICENSE).
+- *Disclaimer: Independent fan-made utility not affiliated with, sponsored by, or endorsed by Sports Interactive or SEGA. Football Manager is a registered trademark of its respective owners.*
