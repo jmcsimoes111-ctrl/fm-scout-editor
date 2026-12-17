@@ -12,10 +12,11 @@ Free native **macOS 14+ (Apple Silicon — M1/M2/M3/M4)** scouting, squad & staf
 - **Changelog / Histórico de Versões:** [CHANGELOG.md](./CHANGELOG.md)
 - **Privacy Policy (PT / EN / FR / ES):** [PRIVACY.md](./PRIVACY.md)
 
-### Integrity Verification (`SHA-256`)
+### Integrity & Security Verification (`SHA-256` & VirusTotal)
 ```text
 7d23aebcd9b95027182d15108dc4a6b65189ab0e867074ec73678b97bd85f147  FM-Scout-Editor-1.7.0-arm64.dmg
 ```
+- **VirusTotal Report:** [View public VirusTotal scan for `FM-Scout-Editor-1.7.0-arm64.dmg`](https://www.virustotal.com/gui/file/7d23aebcd9b95027182d15108dc4a6b65189ab0e867074ec73678b97bd85f147/detection)
 
 ---
 
