@@ -18,6 +18,21 @@ Free native **macOS 14+ (Apple Silicon — M1/M2/M3/M4)** scouting, squad & staf
 
 ---
 
+## Screenshots / Capturas de Ecrã
+
+> **Live save loaded directly from RAM in ~1.1s** (42,445 players • 24,191 staff • 4,549 clubs) — native macOS SwiftUI interface.
+
+### Scouting Hub & Player Search
+![Scouting Hub — Live Player Search](./screenshots/01-scouting-hub.jpg)
+
+### Clubs, Squads, Injuries & Analysis
+![Clubs & Squads — Live Analysis & Editing](./screenshots/02-clubs-squads.jpg)
+
+### Staff Search & Best Role Specialists
+![Staff & Best Options by Role](./screenshots/03-staff-finder.jpg)
+
+---
+
 ## Supported Games / Jogos Suportados
 
 | Game / Jogo | Status |
