@@ -31,6 +31,9 @@ Free native **macOS 14+ (Apple Silicon — M1/M2/M3/M4)** scouting, squad & staf
 ### Staff Search & Best Role Specialists
 ![Staff & Best Options by Role](./screenshots/03-staff-finder.jpg)
 
+### Automatic FM Detection & 1-Click Launcher (SIP Enabled)
+![Automatic Football Manager Detection](./screenshots/04-startup-launcher.jpg)
+
 ---
 
 ## Supported Games / Jogos Suportados
