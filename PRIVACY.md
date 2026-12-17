@@ -1,6 +1,6 @@
 # Política de Privacidade / Privacy Policy / Politique de Confidentialité / Política de Privacidad
 
-**FM Scout & Editor (macOS)** — Última atualização / Last updated: 2026-12-16
+**FM Scout & Editor (macOS)** — Última atualização / Last updated: 2026-12-17
 
 [Português](#português) • [English](#english) • [Français](#français) • [Español](#español)
 
@@ -28,9 +28,10 @@ A aplicação guarda apenas ficheiros locais em `~/Library/Application Support/F
 
 Podes apagar todos estes dados a qualquer momento eliminando essa pasta no Finder.
 
-### 4. Ligações Externas e Donativos (Revolut)
-A aplicação é 100% gratuita e inclui botões opcionais de apoio voluntário (*"Apoiar via Revolut"*).
-- Apenas quando clicas explicitamente nesse botão é aberto o teu browser predefinido em `https://revolut.me/jooduc31`.
+### 4. Ligações Externas, Atualizações Manuais (GitHub) e Donativos (Revolut)
+A aplicação é 100% gratuita e inclui botões opcionais de atualização manual e apoio voluntário:
+- **Atualizações (100% manuais):** apenas quando clicas explicitamente em *"Procurar Atualizações"* a app consulta a API pública de releases do GitHub (`api.github.com/repos/jmcsimoes111-ctrl/fm-scout-editor/releases/latest`) para verificar e transferir o `.dmg` oficial — sem verificações em segundo plano nem identificadores pessoais.
+- **Donativos (*"Apoiar via Revolut"*):** apenas quando clicas explicitamente nesse botão é aberto o teu browser predefinido em `https://revolut.me/jooduc31`.
 - A aplicação **nunca vê, recolhe, processa nem armazena** dados bancários, cartões ou informações de pagamento — qualquer donativo é processado exclusivamente pela Revolut ao abrigo da política de privacidade da Revolut.
 
 ### 5. Contacto e Alterações
@@ -60,9 +61,10 @@ The app stores only local files inside `~/Library/Application Support/FMScoutEdi
 
 You can remove all stored data at any time by deleting that folder in Finder.
 
-### 4. External Links & Voluntary Donations (Revolut)
-The app is 100% free and includes optional voluntary support links (*"Support via Revolut"*).
-- Only when you explicitly click that button does the app open your default web browser to `https://revolut.me/jooduc31`.
+### 4. External Links, Manual Updates (GitHub) & Voluntary Donations (Revolut)
+The app is 100% free and includes optional manual update and voluntary support buttons:
+- **Manual Updates (100% opt-in):** only when you explicitly click *"Check for Updates"* does the app query the public GitHub Releases API (`api.github.com/repos/jmcsimoes111-ctrl/fm-scout-editor/releases/latest`) to check and download the official `.dmg` — no background network checks and no personal identifiers.
+- **Donations (*"Support via Revolut"*):** only when you explicitly click that button does the app open your default web browser to `https://revolut.me/jooduc31`.
 - The app **never sees, collects, processes, or stores** any payment, banking, or personal information — any voluntary donation is handled solely by Revolut under Revolut's own privacy policy.
 
 ### 5. Contact & Updates
@@ -92,9 +94,10 @@ L'application enregistre uniquement des fichiers locaux dans `~/Library/Applicat
 
 Vous pouvez supprimer l'ensemble de ces données à tout moment en supprimant ce dossier dans le Finder.
 
-### 4. Liens Externes et Dons Volontaires (Revolut)
-L'application est 100 % gratuite et propose un bouton facultatif de soutien (*« Soutenir via Revolut »*).
-- Ce n'est que lorsque vous cliquez volontairement sur ce bouton que votre navigateur ouvre `https://revolut.me/jooduc31`.
+### 4. Liens Externes, Mises à Jour Manuelles (GitHub) et Dons Volontaires (Revolut)
+L'application est 100 % gratuite et propose des boutons facultatifs de mise à jour manuelle et de soutien :
+- **Mises à jour (100 % manuelles) :** uniquement lorsque vous cliquez sur *« Rechercher des Mises à Jour »*, l'application interroge l'API publique GitHub Releases (`api.github.com/repos/jmcsimoes111-ctrl/fm-scout-editor/releases/latest`) pour vérifier et télécharger le `.dmg` officiel — aucune vérification en arrière-plan ni identifiant personnel.
+- **Dons (*« Soutenir via Revolut »*) :** uniquement lorsque vous cliquez volontairement sur ce bouton, votre navigateur ouvre `https://revolut.me/jooduc31`.
 - L'application **ne voit, ne collecte, ne traite ni ne stocke jamais** de données bancaires ou de paiement — tout don est traité exclusivement par Revolut conformément à sa propre politique de confidentialité.
 
 ### 5. Contact et Mises à Jour
@@ -124,9 +127,10 @@ La aplicación guarda únicamente archivos locales en `~/Library/Application Sup
 
 Puedes eliminar todos estos datos en cualquier momento borrando dicha carpeta desde el Finder.
 
-### 4. Enlaces Externos y Donaciones Voluntarias (Revolut)
-La aplicación es 100 % gratuita e incluye un botón opcional de apoyo voluntario (*«Apoyar vía Revolut»*).
-- Solo cuando haces clic expresamente en ese botón se abre tu navegador predeterminado en `https://revolut.me/jooduc31`.
+### 4. Enlaces Externos, Actualizaciones Manuales (GitHub) y Donaciones (Revolut)
+La aplicación es 100 % gratuita e incluye botones opcionales de actualización manual y apoyo voluntario:
+- **Actualizaciones (100 % manuales):** solo cuando haces clic expresamente en *«Buscar Actualizaciones»*, la app consulta la API pública de GitHub Releases (`api.github.com/repos/jmcsimoes111-ctrl/fm-scout-editor/releases/latest`) para comprobar y descargar el `.dmg` oficial — sin conexiones en segundo plano ni identificadores personales.
+- **Donaciones (*«Apoyar vía Revolut»*):** solo cuando haces clic expresamente en ese botón se abre tu navegador predeterminado en `https://revolut.me/jooduc31`.
 - La aplicación **nunca ve, recopila, procesa ni almacena** datos bancarios ni información de pago; cualquier donación se gestiona exclusivamente a través de Revolut bajo su propia política de privacidad.
 
 ### 5. Contacto y Actualizaciones

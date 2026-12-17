@@ -4,6 +4,12 @@ Only the latest macOS `.dmg` is kept on [**GitHub Releases**](https://github.com
 
 ---
 
+## v1.7.1 (2026-12-17)
+- **Built-in Manual GitHub Updater (`Check for Updates…`):** 100% opt-in updater accessible from the **Help** menu bar and sidebar (right above Donate) — checks GitHub Releases, validates official GitHub download URLs and bundle signature, downloads `.dmg` with progress, and auto-updates & relaunches in 1 click.
+- **Greyed-Out (Virtual) Player Detection & Filter:** detects FM virtual filler players (`row_id < 0 / db_uid == 0`) with 100% accuracy, hides them by default in Scouting Hub (toggleable via **Hide Greyed Out**), marks them with a `GREYED OUT` (`CINZENTO` / `GRISÉ` / `GRIS`) badge, and excludes them from club squad analysis averages.
+- **Prominent Save Edits Banner & Action Bar:** unmistakable green **Save to FM (`⌘S`)** banner whenever edits are pending (plus highlighted toolbar & Safe Queue save buttons) and upgraded **Support via Revolut** sidebar card.
+- **Stripped Release Binaries:** release binaries are now stripped (`strip -S`) before code signing so zero local developer build paths appear in symbol tables.
+
 ## v1.7.0 (2026-12-17)
 - **Currency & Wage Period Switcher:** switch live from the toolbar between **EUR (€)**, **GBP (£)**, **USD ($)**, and **BRL (R$)**, and display/edit wages in **Weekly**, **Monthly**, or **Yearly** format with automatic bidirectional conversion to FM's internal RAM format.
 - **Full Double-Click Editing:** double-click any **Player** (Search or Club Squad), **Club** (sidebar → Finances), or **Backroom Staff member** (Club Staff analysis → Staff Editor) to open its live editor directly.

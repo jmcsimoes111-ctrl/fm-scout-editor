@@ -8,15 +8,14 @@ Free native **macOS 14+ (Apple Silicon — M1/M2/M3/M4)** scouting, squad & staf
 
 ## Download / Transferir
 
-- **Latest Release (macOS Apple Silicon):** [**Download FM Scout & Editor v1.7.0 (.dmg — 4.6 MB)**](https://github.com/jmcsimoes111-ctrl/fm-scout-editor/releases/latest)
+- **Latest Release (macOS Apple Silicon):** [**Download FM Scout & Editor v1.7.1 (.dmg — 4.6 MB)**](https://github.com/jmcsimoes111-ctrl/fm-scout-editor/releases/latest)
 - **Changelog / Histórico de Versões:** [CHANGELOG.md](./CHANGELOG.md)
 - **Privacy Policy (PT / EN / FR / ES):** [PRIVACY.md](./PRIVACY.md)
 
-### Integrity & Security Verification (`SHA-256` & VirusTotal)
+### Integrity Verification (`SHA-256`)
 ```text
-7d23aebcd9b95027182d15108dc4a6b65189ab0e867074ec73678b97bd85f147  FM-Scout-Editor-1.7.0-arm64.dmg
+7764aa6b062e8f82b4ac8824c53d8f68c39745d812c01883bebae1576269d036  FM-Scout-Editor-1.7.1-arm64.dmg
 ```
-- **VirusTotal Report:** [View public VirusTotal scan for `FM-Scout-Editor-1.7.0-arm64.dmg`](https://www.virustotal.com/gui/file/7d23aebcd9b95027182d15108dc4a6b65189ab0e867074ec73678b97bd85f147/detection)
 
 ---
 
@@ -65,13 +64,13 @@ Free native **macOS 14+ (Apple Silicon — M1/M2/M3/M4)** scouting, squad & staf
 - **Clubs, Squad & Backroom Staff Analysis:** benchmark your squad and coaching staff strengths and weaknesses against league rivals, inspect positional depth, 18-role staff coverage, and edit club finances, all 5 facilities, reputation, and stadium capacity live.
 - **Staff Search & Role Specialist Finder:** search 23,000+ live staff ranked by star rating (`★`) across 23 staff roles and edit all 24 staff attributes + CA/PA directly.
 - **Automatic Startup Launcher & Patch-Agnostic RTTI:** automatically detects installed FM versions across `/Applications`, Steam libraries (including external drives), and Epic Games (`~/Games`), shows a startup version-picker popup when launching, and auto-calibrates FM26/FM27 minor patches via C++ RTTI with fail-closed struct verification.
-- **Safe Queue, Undo/Redo & `.fm` Backups:** review `old → new` diffs before applying (`⌘S`), undo/redo (`⌘Z` / `⇧⌘Z`) with automatic rollback, and create/restore `.fm` save backups directly from the built-in macOS guide (`⌘?`).
+- **Safe Queue, Undo/Redo, Built-in Updater & `.fm` Backups:** review `old → new` diffs before applying via the prominent **Save to FM (`⌘S`)** banner, undo/redo (`⌘Z` / `⇧⌘Z`) with automatic rollback, check for new GitHub releases manually from **Help → Check for Updates…** (100% opt-in), and create/restore `.fm` save backups directly from the built-in macOS guide (`⌘?`).
 
 ---
 
 ## How to Install & Use on macOS / Como Instalar no macOS
 
-1. Open **`FM-Scout-Editor-1.7.0-arm64.dmg`** and drag **FM Scout & Editor.app** into **Applications**.
+1. Open **`FM-Scout-Editor-1.7.1-arm64.dmg`** and drag **FM Scout & Editor.app** into **Applications**.
 2. **First launch (Gatekeeper):** because this free community release is not signed with a paid Apple *Developer ID* certificate, macOS may show a Gatekeeper prompt on first launch:
    - Open **System Settings → Privacy & Security** and click **Open Anyway** (*Definições do Sistema → Privacidade e Segurança → Abrir Mesmo Assim*), **or**
    - Run in Terminal:
