@@ -8,12 +8,12 @@ Free native **macOS 14+ (Apple Silicon — M1/M2/M3/M4)** scouting, squad & staf
 
 ## Download / Transferir
 
-- **Latest Release (macOS Apple Silicon):** [**Download FM Scout & Editor v1.6.0 (.dmg — 4.6 MB)**](https://github.com/jmcsimoes111-ctrl/fm-scout-editor/releases/latest)
+- **Latest Release (macOS Apple Silicon):** [**Download FM Scout & Editor v1.7.0 (.dmg — 4.6 MB)**](https://github.com/jmcsimoes111-ctrl/fm-scout-editor/releases/latest)
 - **Privacy Policy (PT / EN / FR / ES):** [PRIVACY.md](./PRIVACY.md)
 
 ### Integrity Verification (`SHA-256`)
 ```text
-baf64d803fec8a7f6180daa6fd18f15d775b10f795a0e99170cc0f55a4cf68b5  FM-Scout-Editor-1.6.0-arm64.dmg
+7d23aebcd9b95027182d15108dc4a6b65189ab0e867074ec73678b97bd85f147  FM-Scout-Editor-1.7.0-arm64.dmg
 ```
 
 ---
@@ -38,7 +38,7 @@ baf64d803fec8a7f6180daa6fd18f15d775b10f795a0e99170cc0f55a4cf68b5  FM-Scout-Edito
 
 ## Key Features / Funcionalidades Principais
 
-- **Scouting Hub & Player Editor:** instant accent-insensitive multi-word search across 42,000+ live players, quick presets (*Wonderkids*, *U19 Gems*, *Bargains*, *Contract Expiring*, *Free Agents*, *Elite Mentality*), hidden attributes, fatigue/rest (`jadedness`), live active injuries (read + instant heal & duration edit), live arranged future transfers (read + fee/date edit & cancel), contracts, 14-position editor (`1–20`), radar chart, side-by-side comparison (up to 3 players), and CSV shortlist export.
+- **Scouting Hub & Player Editor:** instant accent-insensitive multi-word search across 42,000+ live players, quick presets (*Wonderkids*, *U19 Gems*, *Bargains*, *Contract Expiring*, *Free Agents*, *Elite Mentality*), double-click editing across players, clubs and backroom staff, live currency (`€ / £ / $ / R$`) and wage period (`Weekly / Monthly / Yearly`) switcher matching your in-game preferences, hidden attributes, fatigue/rest (`jadedness`), live active injuries (read + instant heal & duration edit), live arranged future transfers (read + fee/date edit & cancel), contracts, 14-position editor (`1–20`), radar chart, side-by-side comparison (up to 3 players), and CSV shortlist export.
 - **Clubs, Squad & Backroom Staff Analysis:** benchmark your squad and coaching staff strengths and weaknesses against league rivals, inspect positional depth, 18-role staff coverage, and edit club finances, all 5 facilities, reputation, and stadium capacity live.
 - **Staff Search & Role Specialist Finder:** search 23,000+ live staff ranked by star rating (`★`) across 23 staff roles and edit all 24 staff attributes + CA/PA directly.
 - **Automatic Startup Launcher & Patch-Agnostic RTTI:** automatically detects installed FM versions across `/Applications`, Steam libraries (including external drives), and Epic Games (`~/Games`), shows a startup version-picker popup when launching, and auto-calibrates FM26/FM27 minor patches via C++ RTTI with fail-closed struct verification.
@@ -48,7 +48,7 @@ baf64d803fec8a7f6180daa6fd18f15d775b10f795a0e99170cc0f55a4cf68b5  FM-Scout-Edito
 
 ## How to Install & Use on macOS / Como Instalar no macOS
 
-1. Open **`FM-Scout-Editor-1.6.0-arm64.dmg`** and drag **FM Scout & Editor.app** into **Applications**.
+1. Open **`FM-Scout-Editor-1.7.0-arm64.dmg`** and drag **FM Scout & Editor.app** into **Applications**.
 2. **First launch (Gatekeeper):** because this free community release is not signed with a paid Apple *Developer ID* certificate, macOS may show a Gatekeeper prompt on first launch:
    - Open **System Settings → Privacy & Security** and click **Open Anyway** (*Definições do Sistema → Privacidade e Segurança → Abrir Mesmo Assim*), **or**
    - Run in Terminal:
