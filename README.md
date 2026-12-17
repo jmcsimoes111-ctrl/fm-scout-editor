@@ -36,13 +36,16 @@ Free native **macOS 14+ (Apple Silicon — M1/M2/M3/M4)** scouting, squad & staf
 
 ---
 
-## Supported Games / Jogos Suportados
+## Supported Games & Requirements / Jogos Suportados e Requisitos
 
 | Game / Jogo | Status |
 | :--- | :--- |
 | **Football Manager 26 (`26.3.2` & patches)** | ✅ Fully calibrated + automatic RTTI auto-calibration for minor patches |
 | **Football Manager 27 (`27.2.1` & patches)** | ✅ Fully calibrated + automatic RTTI auto-calibration (Steam & Demo verified; Epic via Heroic) |
 | **Football Manager 28+** | 🔜 Multi-version offset profile engine ready (auto-detects install; write-guarded until calibrated per patch) |
+
+- **System Requirements:** macOS **14.0 (Sonoma) or newer** on **Apple Silicon (`M1 / M2 / M3 / M4`)** *(not compatible with older Intel Macs)*.
+- **Windows x64:** *Coming soon / Em breve.*
 
 ---
 
@@ -77,6 +80,23 @@ Free native **macOS 14+ (Apple Silicon — M1/M2/M3/M4)** scouting, squad & staf
    - Quit Football Manager if it is already running.
    - Launch Football Manager directly from the startup popup or **Launch FM / Abrir FM** (Steam & standalone macOS work with 1 click; Steam users can also copy the optional Steam Launch Options from **macOS Help**; Epic Games macOS users can connect with SIP enabled via **Heroic Games Launcher** using the 1-click path in **macOS Help**).
    - Load your save in-game and press **`⌘L`** (**Load Save / Carregar Save**).
+
+---
+
+## FAQ & Troubleshooting / Perguntas Frequentes
+
+- **macOS says *"FM Scout & Editor is damaged"* or *"unverified developer"*:**
+  Because this is a free community build without a paid Apple Developer ID notarization, macOS flags downloaded `.dmg` apps with quarantine. Open **Terminal** and run:
+  ```bash
+  xattr -dr com.apple.quarantine "/Applications/FM Scout & Editor.app"
+  ```
+  *(You can also verify the `.dmg` file integrity using the `SHA-256` hash above.)*
+- **Do I always need to launch Football Manager from the app?**
+  Launching FM from the app (or adding the 1-line **Steam Launch Options** shown in **macOS Help**) is what allows live RAM reading/editing **with macOS SIP enabled** and without `sudo`. With Steam Launch Options configured, you can open FM directly from Steam as usual and press **`⌘L`** anytime.
+- **Does it work with Epic Games Store on macOS?**
+  Yes — to keep macOS SIP enabled on Epic Games, launch FM via **Heroic Games Launcher** using the 1-click bridge path included inside **macOS Help**.
+- **Found a bug or have a feature request?**
+  Open a report on [**GitHub Issues**](https://github.com/jmcsimoes111-ctrl/fm-scout-editor/issues) and include your macOS version, FM version/storefront (Steam, Epic, standalone), and what happened.
 
 ---
 
