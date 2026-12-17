@@ -1,0 +1,34 @@
+# Changelog / Histórico de Versões — FM Scout & Editor (macOS)
+
+Only the latest macOS `.dmg` is kept on [**GitHub Releases**](https://github.com/jmcsimoes111-ctrl/fm-scout-editor/releases/latest) so users always get the newest, safest build. Full version history is tracked below.
+
+---
+
+## v1.7.0 (2026-12-17)
+- **Currency & Wage Period Switcher:** switch live from the toolbar between **EUR (€)**, **GBP (£)**, **USD ($)**, and **BRL (R$)**, and display/edit wages in **Weekly**, **Monthly**, or **Yearly** format with automatic bidirectional conversion to FM's internal RAM format.
+- **Full Double-Click Editing:** double-click any **Player** (Search or Club Squad), **Club** (sidebar → Finances), or **Backroom Staff member** (Club Staff analysis → Staff Editor) to open its live editor directly.
+
+## v1.6.0 (2026-12-16)
+- **Patch-Agnostic C++ RTTI Auto-Calibration (`DynamicRTTIResolver`):** automatically locates FM26/FM27 memory structs across minor game patches with fail-closed verification.
+- **Automatic Startup FM Version Picker (`⇧⌘O`):** detects installed FM versions across `/Applications`, Steam libraries (including external drives), and Epic Games (`~/Games`), letting you pick which FM to launch.
+- **Dead-PID & Stale-Socket Auto-Cleanup:** automatically cleans orphaned bridge sockets when the game closes or restarts.
+- **Steam & Epic (Heroic) Guides:** added 1-click copyable Steam Launch Options and Heroic Games Launcher setup in **macOS Help** to connect with SIP enabled.
+
+## v1.5.0 (2026-12-16)
+- **Multi-Version FM26 / FM27 / FM28+ Rebrand & Engine:** removed hardcoded "26" naming, added verified **FM27 (`27.2.1`)** support alongside **FM26 (`26.3.2`)**, and prepared versioned offset profiles for future FM releases.
+
+## v1.4.0 (2026-12-16)
+- **Full 4-Language Support (PT / EN / FR / ES):** complete authentic Football Manager localization across all 60 player attributes, 24 staff attributes, 14 positions, 18 tactical roles, 23 staff roles, squad/staff analysis, and guides — with automatic macOS language detection (English fallback) and instant toolbar switching (`🌐`).
+- **Privacy Policy (`PRIVACY.md`):** published 4-language offline & zero-telemetry privacy policy.
+
+## v1.3.0 (2026-12-16)
+- **Live Save Load Optimization:** massively accelerated live RAM reading (~1.1s for 42,000+ players, 24,000+ staff, and 4,500+ clubs via batched multi-read IPC).
+- **Live Injuries, Fatigue & Future Transfers:** read & edit active injuries (heal / duration), fatigue/rest filters, and arranged future transfers (fee / date / cancel).
+
+## v1.2.0 (2026-12-16)
+- **Squad & Backroom Staff Analysis:** benchmark club squad and coaching staff strengths and weaknesses against league rivals.
+- **Staff Specialist Finder:** search 24,000+ staff ranked by star rating (`★`) across 23 roles.
+- **UX Overhaul:** streamlined sidebar navigation, one-click Clear All Filters, and accent-insensitive multi-word search.
+
+## v1.1.0 (2026-12-16)
+- **Initial macOS Apple Silicon Public Release:** native SwiftUI Scouting Hub, real-time player & club editor working with **macOS SIP enabled** (via `libFMBridge.dylib`), safe diff queue, Undo/Redo, and `.fm` save backup/restore guide.

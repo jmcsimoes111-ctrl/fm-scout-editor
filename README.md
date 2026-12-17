@@ -9,6 +9,7 @@ Free native **macOS 14+ (Apple Silicon — M1/M2/M3/M4)** scouting, squad & staf
 ## Download / Transferir
 
 - **Latest Release (macOS Apple Silicon):** [**Download FM Scout & Editor v1.7.0 (.dmg — 4.6 MB)**](https://github.com/jmcsimoes111-ctrl/fm-scout-editor/releases/latest)
+- **Changelog / Histórico de Versões:** [CHANGELOG.md](./CHANGELOG.md)
 - **Privacy Policy (PT / EN / FR / ES):** [PRIVACY.md](./PRIVACY.md)
 
 ### Integrity Verification (`SHA-256`)
