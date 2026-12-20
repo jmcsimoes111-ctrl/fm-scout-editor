@@ -4,6 +4,12 @@ Only the latest macOS `.dmg` is kept on [**GitHub Releases**](https://github.com
 
 ---
 
+## v1.8.0 (2026-12-20)
+- **Live Future Transfers (Create, Edit & Cancel in RAM):** schedule brand-new arranged future transfers (*Permanent* or *Free / Pre-Contract*) directly into live FM26/FM27 memory across all 4 engine structures — instantly showing the green **`Trn`** badge on the player profile, appearing in both clubs' Future Transfers lists, preserving the player's contract terms at the new club, and executing cleanly on join date with full in-game news!
+- **Transfer Window Presets & Full Club Search (4,500+ Clubs):** instant club autocomplete across every loaded club in the save plus 1-click date presets aligned with your live in-game date (**Tomorrow (+1d)**, **Winter — Jan 1**, **End of Season — Jun 30**, **Summer — Jul 1**).
+- **Make Wonderkid (`Tornar Wonderkid`):** 1-click authentic Wonderkid builder with **Natural** (PA + elite personality + low injury proneness) and **Immediate** (PA + CA + position-aware attribute scaling for RCA consistency + live Home/Current/World reputations) modes, routed safely through the Safe Queue (`⌘S`).
+- **Exact Player UID, Virtual & Future-Transfer Alignment Fix:** fixed an off-by-one secondary vtable offset in `ACTUAL_PLAYER` so all 42,000+ players display their exact official FM UID, exact greyed-out (`isVirtual`) flag, and exact arranged future transfer mapping.
+
 ## v1.7.1 (2026-12-17)
 - **Built-in Manual GitHub Updater (`Check for Updates…`):** 100% opt-in updater accessible from the **Help** menu bar and sidebar (right above Donate) — checks GitHub Releases, validates official GitHub download URLs and bundle signature, downloads `.dmg` with progress, and auto-updates & relaunches in 1 click.
 - **Greyed-Out (Virtual) Player Detection & Filter:** detects FM virtual filler players (`row_id < 0 / db_uid == 0`) with 100% accuracy, hides them by default in Scouting Hub (toggleable via **Hide Greyed Out**), marks them with a `GREYED OUT` (`CINZENTO` / `GRISÉ` / `GRIS`) badge, and excludes them from club squad analysis averages.

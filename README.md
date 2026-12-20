@@ -8,13 +8,13 @@ Free native **macOS 14+ (Apple Silicon — M1/M2/M3/M4)** scouting, squad & staf
 
 ## Download / Transferir
 
-- **Latest Release (macOS Apple Silicon):** [**Download FM Scout & Editor v1.7.1 (.dmg — 4.6 MB)**](https://github.com/jmcsimoes111-ctrl/fm-scout-editor/releases/latest)
+- **Latest Release (macOS Apple Silicon):** [**Download FM Scout & Editor v1.8.0 (.dmg — 4.7 MB)**](https://github.com/jmcsimoes111-ctrl/fm-scout-editor/releases/latest)
 - **Changelog / Histórico de Versões:** [CHANGELOG.md](./CHANGELOG.md)
 - **Privacy Policy (PT / EN / FR / ES):** [PRIVACY.md](./PRIVACY.md)
 
 ### Integrity Verification (`SHA-256`)
 ```text
-7764aa6b062e8f82b4ac8824c53d8f68c39745d812c01883bebae1576269d036  FM-Scout-Editor-1.7.1-arm64.dmg
+18e96799fa69bde32250ccef062e0a909105b575d986beb659a8670366c8d054  FM-Scout-Editor-1.8.0-arm64.dmg
 ```
 
 ---
@@ -60,7 +60,7 @@ Free native **macOS 14+ (Apple Silicon — M1/M2/M3/M4)** scouting, squad & staf
 
 ## Key Features / Funcionalidades Principais
 
-- **Scouting Hub & Player Editor:** instant accent-insensitive multi-word search across 42,000+ live players, quick presets (*Wonderkids*, *U19 Gems*, *Bargains*, *Contract Expiring*, *Free Agents*, *Elite Mentality*), double-click editing across players, clubs and backroom staff, live currency (`€ / £ / $ / R$`) and wage period (`Weekly / Monthly / Yearly`) switcher matching your in-game preferences, hidden attributes, fatigue/rest (`jadedness`), live active injuries (read + instant heal & duration edit), live arranged future transfers (read + fee/date edit & cancel), contracts, 14-position editor (`1–20`), radar chart, side-by-side comparison (up to 3 players), and CSV shortlist export.
+- **Scouting Hub & Player Editor:** instant accent-insensitive multi-word search across 42,000+ live players, quick presets (*Wonderkids*, *U19 Gems*, *Bargains*, *Contract Expiring*, *Free Agents*, *Elite Mentality*), **Make Wonderkid** (Natural & Immediate modes with position-aware attributes & live reputations), double-click editing across players, clubs and backroom staff, live currency (`€ / £ / $ / R$`) and wage period (`Weekly / Monthly / Yearly`) switcher matching your in-game preferences, hidden attributes, fatigue/rest (`jadedness`), live active injuries (read + instant heal & duration edit), **Live Future Transfers** (create, edit destination club/fee/date/type & cancel directly in RAM with 4,500+ club autocomplete and transfer-window date presets), contracts, 14-position editor (`1–20`), radar chart, side-by-side comparison (up to 3 players), and CSV shortlist export.
 - **Clubs, Squad & Backroom Staff Analysis:** benchmark your squad and coaching staff strengths and weaknesses against league rivals, inspect positional depth, 18-role staff coverage, and edit club finances, all 5 facilities, reputation, and stadium capacity live.
 - **Staff Search & Role Specialist Finder:** search 23,000+ live staff ranked by star rating (`★`) across 23 staff roles and edit all 24 staff attributes + CA/PA directly.
 - **Automatic Startup Launcher & Patch-Agnostic RTTI:** automatically detects installed FM versions across `/Applications`, Steam libraries (including external drives), and Epic Games (`~/Games`), shows a startup version-picker popup when launching, and auto-calibrates FM26/FM27 minor patches via C++ RTTI with fail-closed struct verification.
@@ -70,7 +70,7 @@ Free native **macOS 14+ (Apple Silicon — M1/M2/M3/M4)** scouting, squad & staf
 
 ## How to Install & Use on macOS / Como Instalar no macOS
 
-1. Open **`FM-Scout-Editor-1.7.1-arm64.dmg`** and drag **FM Scout & Editor.app** into **Applications**.
+1. Open **`FM-Scout-Editor-1.8.0-arm64.dmg`** and drag **FM Scout & Editor.app** into **Applications**.
 2. **First launch (Gatekeeper):** because this free community release is not signed with a paid Apple *Developer ID* certificate, macOS may show a Gatekeeper prompt on first launch:
    - Open **System Settings → Privacy & Security** and click **Open Anyway** (*Definições do Sistema → Privacidade e Segurança → Abrir Mesmo Assim*), **or**
    - Run in Terminal:
